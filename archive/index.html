@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-root=".." data-page="archive">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive — Sayuri Kose</title>
+  <meta name="description" content="Selected published articles, investigative reports, and podcast interviews by journalist Sayuri Kose." />
+  <link rel="canonical" href="https://sayurikose.com/archive/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-wordmark" href="../" data-site-name>Sayuri Kose</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../">Projects</a>
+        <a href="./" aria-current="page">Archive</a>
+        <a href="../about/">About</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-open aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="container mobile-drawer-header">
+      <a class="site-wordmark" href="../" data-site-name>Sayuri Kose</a>
+      <button type="button" class="close-btn" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="container mobile-drawer-nav" aria-label="Mobile">
+      <a href="../">Projects</a>
+      <a href="./" aria-current="page">Archive</a>
+      <a href="../about/">About</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+
+  <main class="site-main">
+    <div class="container">
+      <div class="page-head">
+        <h1 class="page-title">Selected Works</h1>
+        <p class="page-lead" id="archive-intro">Selected articles, reporting, and podcast interviews published in Japanese and international media.</p>
+      </div>
+
+      <div class="filter-bar" id="archive-filters" aria-label="Filter works"></div>
+      <ul class="archive-list" id="archive-list"></ul>
+    </div>
+  </main>
+
+  <script src="../js/app.js" defer></script>
+</body>
+</html>

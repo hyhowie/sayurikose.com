@@ -1,0 +1,43 @@
+{
+  "name": "Sayuri Kose",
+  "tagline": "Journalist · Editor · Translator",
+  "locationLine": "Nagasaki, Japan / The Hague, Netherlands",
+  "email": "hello@sayurikose.com",
+  "instagramHandle": "@nl_nas",
+  "instagramUrl": "https://www.instagram.com/nl_nas/",
+  "company": "UNNYA (KVK: 96548924)",
+  "copyrightYear": "2026",
+  "aboutParagraphs": [
+    "Sayuri Kose (b. Nagasaki, Japan / based in The Hague) is a Japanese journalist, editor, and English-Japanese translator. Her work investigates social themes such as youth isolation, war memory, and peace, drawing on both her roots in Nagasaki and her international experience in the Netherlands to approach local issues from a global perspective.",
+    "With a strong commitment to cross-cultural storytelling, she develops projects that connect cultures, communities, and generations, often combining research, reporting, and public engagement. Sayuri Kose holds a Bachelor of Arts in Business Administration from Kobe University (JP), completed an exchange year at the Norwegian School of Economics (NO). She also holds a Master of Arts in International Communication Management at The Hague University of Applied Sciences (NL).",
+    "Her reporting includes interviews with Nobel laureates, coverage of major cultural and peace-related events, and contributions to both Japanese and international media. She has also presented lectures and participated in exhibitions that explore family history, cultural memory, and local storytelling."
+  ],
+  "aboutHighlights": [
+    {
+      "label": "Based in",
+      "value": "The Hague, Netherlands"
+    },
+    {
+      "label": "Origin",
+      "value": "Nagasaki, Japan"
+    },
+    {
+      "label": "Practice",
+      "value": "Journalism, Editing, Translation, Research"
+    },
+    {
+      "label": "Languages",
+      "value": "Japanese / English"
+    },
+    {
+      "label": "Education",
+      "value": "MA International Communication Management, The Hague University of Applied Sciences; BA Business Administration, Kobe University (Exchange: NHH Norwegian School of Economics)"
+    },
+    {
+      "label": "Entity",
+      "value": "UNNYA (KVK: 96548924)"
+    }
+  ],
+  "contactEn": "I am based in The Hague, the Netherlands. You can contact me for inquiries about interviews, translation, and research work. I'm happy to collaborate!",
+  "contactJp": "オランダのハーグを拠点に活動しています。インタビュー、翻訳、リサーチに関するご依頼・お問い合わせはお気軽にご連絡ください。コラボレーションも大歓迎です！"
+}

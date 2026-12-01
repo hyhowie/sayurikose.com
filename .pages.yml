@@ -1,0 +1,207 @@
+media:
+  input: images/projects
+  output: images/projects
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: data/projects.json
+    fields:
+      - name: projects
+        label: Project Grid
+        type: object
+        list: true
+        collapsible: true
+        collapsed: true
+        summary: "{title} ({year})"
+        fields:
+          - name: slug
+            label: URL Slug
+            type: string
+            required: true
+            description: "Short lowercase URL name, e.g. my-new-project (no spaces)."
+          - name: title
+            label: Project Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle / Japanese Title
+            type: string
+            description: "Optional secondary title (e.g. Japanese title)."
+          - name: year
+            label: Year / Date
+            type: string
+            required: true
+            description: "Shown on hover and on the project page, e.g. 2026 or May 22–24, 2026."
+          - name: category
+            label: Category
+            type: string
+            description: "e.g. Reporting, Documentary, Exhibition, Publication, Audio, Event"
+          - name: role
+            label: Role
+            type: string
+            description: "Your role in this project."
+          - name: location
+            label: Location
+            type: string
+            description: "e.g. Nagasaki, Japan / The Hague, Netherlands"
+          - name: coverImage
+            label: Cover Photo (Grid Square)
+            type: image
+            required: true
+            description: "Displayed as a square thumbnail on the main grid and as the first project image."
+          - name: coverAlt
+            label: Cover Photo Description (Alt Text)
+            type: string
+            description: "Brief description of the photo for accessibility and SEO."
+          - name: gallery
+            label: Additional Photos
+            type: object
+            list: true
+            collapsible: true
+            collapsed: true
+            summary: "{caption}"
+            fields:
+              - name: image
+                label: Photo
+                type: image
+                required: true
+              - name: alt
+                label: Photo Description (Alt Text)
+                type: string
+              - name: caption
+                label: Caption
+                type: string
+          - name: summary
+            label: Short Summary (SEO)
+            type: string
+            description: "1–2 sentence summary used for search engines and social sharing."
+          - name: body
+            label: Project Description (English / Bilingual)
+            type: text
+            required: true
+            description: "Full project text. Separate paragraphs with a blank line. Links can be written as [label](https://...)."
+          - name: credits
+            label: Credits & Production Info
+            type: string
+            list: true
+            description: "Optional credit lines, e.g. 'Filming: Naoya Mishiro, Ryo Sasaki, Sayuri Kose'."
+          - name: links
+            label: Related Links
+            type: object
+            list: true
+            collapsible: true
+            collapsed: true
+            summary: "{label}"
+            fields:
+              - name: label
+                label: Link Label
+                type: string
+                required: true
+              - name: url
+                label: URL
+                type: string
+                required: true
+
+  - name: archive
+    label: Selected Works (Archive)
+    type: file
+    path: data/archive.json
+    fields:
+      - name: intro
+        label: Archive Introduction
+        type: string
+      - name: works
+        label: Published Works & Interviews
+        type: object
+        list: true
+        collapsible: true
+        collapsed: true
+        summary: "{title} ({date})"
+        fields:
+          - name: title
+            label: English Title
+            type: string
+            required: true
+          - name: subtitleJp
+            label: Japanese Title / Subtitle
+            type: string
+          - name: summary
+            label: Summary
+            type: text
+          - name: date
+            label: Date
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Contribution
+                - Interview
+                - Exhibition
+                - Translation
+                - Publication
+          - name: url
+            label: External Link
+            type: string
+            required: true
+
+  - name: site
+    label: Site Info, About & Contact
+    type: file
+    path: data/site.json
+    fields:
+      - name: name
+        label: Site Name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: locationLine
+        label: Location Line
+        type: string
+      - name: email
+        label: Contact Email Address
+        type: string
+        required: true
+        description: "Displayed as a clickable mailto link on the Contact page."
+      - name: instagramHandle
+        label: Instagram Handle
+        type: string
+      - name: instagramUrl
+        label: Instagram URL
+        type: string
+      - name: company
+        label: Company / Registration
+        type: string
+      - name: copyrightYear
+        label: Copyright Year
+        type: string
+      - name: aboutParagraphs
+        label: About Biography Paragraphs
+        type: text
+        list: true
+      - name: aboutHighlights
+        label: About Sidebar Facts
+        type: object
+        list: true
+        collapsible: true
+        collapsed: true
+        summary: "{label}: {value}"
+        fields:
+          - name: label
+            label: Label
+            type: string
+          - name: value
+            label: Value
+            type: string
+      - name: contactEn
+        label: Contact Text (English)
+        type: text
+      - name: contactJp
+        label: Contact Text (Japanese)
+        type: text

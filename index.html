@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-root="." data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayuri Kose — Journalist, Editor, Translator</title>
+  <meta name="description" content="Sayuri Kose is a Japanese journalist, editor, and English-Japanese translator based in The Hague, exploring social issues, war memory, peace, and cross-cultural storytelling." />
+  <link rel="canonical" href="https://sayurikose.com/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sayuri Kose — Journalist, Editor, Translator" />
+  <meta property="og:description" content="Minimalist portfolio of journalist, editor, and translator Sayuri Kose (Nagasaki / The Hague)." />
+  <meta property="og:url" content="https://sayurikose.com/" />
+  <meta property="og:image" content="https://sayurikose.com/images/projects/vasetopraynl-1.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Typography: Manrope + Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <!-- Structured Data for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sayuri Kose",
+    "url": "https://sayurikose.com/",
+    "jobTitle": "Journalist, Editor, Translator",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "The Hague, Netherlands"
+    },
+    "sameAs": [
+      "https://www.instagram.com/nl_nas/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-wordmark" href="./" data-site-name>Sayuri Kose</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./" aria-current="page">Projects</a>
+        <a href="./archive/">Archive</a>
+        <a href="./about/">About</a>
+        <a href="./contact/">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-open aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="container mobile-drawer-header">
+      <a class="site-wordmark" href="./" data-site-name>Sayuri Kose</a>
+      <button type="button" class="close-btn" data-menu-close aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav class="container mobile-drawer-nav" aria-label="Mobile">
+      <a href="./" aria-current="page">Projects</a>
+      <a href="./archive/">Archive</a>
+      <a href="./about/">About</a>
+      <a href="./contact/">Contact</a>
+    </nav>
+  </div>
+
+  <main class="site-main">
+    <div class="container">
+      <div class="intro-strip">
+        <span data-site-tagline>Journalist · Editor · Translator</span>
+        <span data-site-location>Nagasaki, Japan / The Hague, Netherlands</span>
+      </div>
+
+      <h1 class="sr-only">Projects by Sayuri Kose</h1>
+      <ul class="project-grid" id="project-grid" aria-label="Projects"></ul>
+
+      <noscript>
+        <p class="status-message">Please enable JavaScript to view the interactive project grid.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
